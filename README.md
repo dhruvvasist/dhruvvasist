@@ -1,16 +1,13 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Dhruv Vasist.
+Hi My name is Dhruv Vasist.  ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) 
 =====================================================================================================================================
 
 Full-stack Developer
---------------------
 
-I am a passionate learner, since last 2 months. Starting with frontend development with HTML, CSS, JS with some Python experience. Currently learning and looking forward to be a productive Full-stack developer.
 
-* 🌍  I'm based in Delhi, India
-* ✉️  You can contact me at [dhruvvasist8002@gmail.com](mailto:dhruvvasist8002@gmail.com)
-* 🧠  I'm learning JavaScript
-* 🤝  I'm open to collaborating on your ideas.
-* ⚡  Even though I sit on my chair for hours, I am fast as a Rapidash.
+* Based in Delhi, India
+* Contact me at [dhruvvasist8002@gmail.com](mailto:dhruvvasist8002@gmail.com)
+* Open to collaborating on your ideas.
+* Even though I sit on my chair for hours, I am fast as a Rapidash.
 
 
 ### Skills
