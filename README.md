@@ -29,7 +29,7 @@ Full-stack Developer
     </picture>
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="http://www.instagram.com/kaneki_kun.011" target="_blank" rel="noreferrer">
+  <a href="http://www.instagram.com/dhruvizzhere" target="_blank" rel="noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" />
