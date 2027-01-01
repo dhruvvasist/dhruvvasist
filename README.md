@@ -7,7 +7,7 @@ Full-stack Developer
 * Based in Delhi, India
 * Contact me at [dhruvvasist8002@gmail.com](mailto:dhruvvasist8002@gmail.com)
 * Open to collaborating on your ideas.
-* Even though I sit on my chair for hours, I am fast as a Rapidash.
+* Even though I sit on my chair for hours, I am fast as a Rapidash :D
 
 
 ### Skills
